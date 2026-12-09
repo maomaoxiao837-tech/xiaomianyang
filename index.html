@@ -8,16 +8,17 @@
   <meta name="description" content="MAO / 未完成的世界。一座关于影像、交互与视觉实验的个人数字展馆概念预览。" />
   <title>MAO — 未完成的世界 / Experimental Gallery</title>
   <link rel="stylesheet" href="./styles.css" /><link rel="stylesheet" href="./sketch.css" />
-<link rel="stylesheet" href="integration.css" /></head>
+<link rel="stylesheet" href="integration.css" /><link rel="stylesheet" href="writings.css" /></head>
 <body><a class="skip-link" href="#works">跳到作品</a>
   <div class="grain" aria-hidden="true"></div>
   <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
   <header class="site-header" id="siteHeader">
     <a class="brand" href="#home" aria-label="返回首页"><span class="brand-icon">M<span class="dot"></span></span><span class="brand-word">MAO<span class="brand-suffix"> / STUDIO</span></span></a>
     <nav class="main-nav" id="mainNav" aria-label="主导航">
-      <a href="#works" data-nav="works">作品集 <span>01</span></a>
-      <a href="#lab" data-nav="lab">实验室 <span>02</span></a>
-      <a href="#about" data-nav="about">关于 <span>03</span></a>
+      <a href="#works" data-nav="works"><span>01</span> 作品集</a>
+      <a href="#lab" data-nav="lab"><span>02</span> 实验室</a>
+      <a href="#writings" data-nav="writings"><span>03</span> 文字档案</a>
+      <a href="#about" data-nav="about"><span>04</span> 关于</a>
     </nav>
     <div class="header-actions">
       <button class="motion-toggle" id="motionToggle" aria-label="关闭动态效果" title="开关动态效果"><span class="motion-led"></span><span id="motionLabel">MOTION ON</span></button>
@@ -60,7 +61,22 @@
 </div></details></section>
     <section class="lab" id="lab"><div class="section-wrap lab-inner"><div class="lab-text"><div class="section-kicker light"><span class="section-no">02 /</span> INTERACTIVE PLAYGROUND</div><h2>让想法<br/><em>动起来。</em></h2><p>这一片区域不是用来看的。<br/>是用来触碰、试错、重新排列的。</p><div class="lab-controls"><button id="labScatter" class="lab-btn active">打散粒子</button><button id="labGather" class="lab-btn">重新聚合</button></div><div class="lab-caption">TRY IT — 点击画布 / 移动鼠标 / 切换模式</div></div><div class="lab-visual" id="labVisual" role="img" aria-label="可以点击或移动鼠标操控的粒子艺术实验"><canvas id="labCanvas"></canvas><div class="lab-visual-top">EXPERIMENT NO. 005 <span>↗</span></div><div class="lab-visual-bottom">MATTER / MOTION / MEMORY <span id="labCount">128 PARTICLES</span></div></div></div></section>
 
-    <section class="manifesto section-wrap" id="about"><div class="section-kicker"><span class="section-no">03 /</span> ABOUT THE CREATOR</div><div class="manifesto-grid"><div class="manifesto-symbol" aria-hidden="true">✳<span>MAO / STUDIO</span></div><div class="manifesto-content"><h2>创作不一定<br/>需要<span class="serif-em">答案。</span></h2><p>MAO / STUDIO 是一个正在形成中的个人数字展馆。它关心影像如何传递情绪、交互如何改变观看，以及一个尚未完成的想法如何逐渐有了形状。</p><p>这里保留概念草稿、探索过程与新的尝试。作品与个人故事，会慢慢填满这个世界。</p><div class="manifesto-actions"><a href="#works">浏览作品 <span>↗</span></a><a href="#lab">进入实验室 <span>↗</span></a></div></div></div></section>
+    <section class="writings-preview section-wrap" id="writings" aria-labelledby="writings-title">
+      <div class="writing-section-top"><div><p class="section-kicker"><span class="section-no">03 /</span> WRITINGS</p><h2 id="writings-title">文字档案</h2></div><a class="writing-all" href="./writings/index.html">查看全部文章 <span>02 ↗</span></a></div>
+      <article class="writing-feature">
+    <div class="feature-main"><p class="writing-label">精选文章 / 001</p>
+    <h3><a href="./writings/who-decides-what-i-want/index.html">谁在决定我想要什么？</a></h3>
+    <p class="feature-subtitle">框架效应、偏好建构与 AI 对自主决策的影响</p>
+    <div class="writing-meta"><span class="date-pending">日期待补充</span><span>认知科学 / 人机关系 / 自主性</span></div></div>
+    <div class="feature-side"><div class="excerpt"><span class="writing-label">原文摘录</span><p>比起获得一个正确的答案，我更希望保留重新定义问题的能力。</p></div>
+    <a class="writing-read" href="./writings/who-decides-what-i-want/index.html">阅读手稿 <span aria-hidden="true">↗</span></a></div>
+  </article>
+<article class="writing-row has-cover"><span class="writing-label row-number">002</span>
+  <div class="row-copy"><h3><a href="./writings/doubao-did-not-say/index.html">豆包没有讲</a></h3><div class="writing-meta"><time datetime="2026-11-28">2026.11.28</time><span>教育 / AI / 社会观察</span></div><p class="row-excerpt">他们赞美机器的思考能力，却很少检查自己的思考能力。</p></div>
+  <a class="row-cover" href="./writings/doubao-did-not-say/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/writings/doubao-original.png" alt="" loading="lazy" width="768" height="1024"></a>
+  <a class="row-arrow" href="./writings/doubao-did-not-say/index.html" aria-label="阅读：豆包没有讲">↗</a></article>
+    </section>
+    <section class="manifesto section-wrap" id="about"><div class="section-kicker"><span class="section-no">04 /</span> ABOUT THE CREATOR</div><div class="manifesto-grid"><div class="manifesto-symbol" aria-hidden="true">✳<span>MAO / STUDIO</span></div><div class="manifesto-content"><h2>创作不一定<br/>需要<span class="serif-em">答案。</span></h2><p>MAO / STUDIO 是一个正在形成中的个人数字展馆。它关心影像如何传递情绪、交互如何改变观看，以及一个尚未完成的想法如何逐渐有了形状。</p><p>这里保留概念草稿、探索过程与新的尝试。作品与个人故事，会慢慢填满这个世界。</p><div class="manifesto-actions"><a href="#works">浏览作品 <span>↗</span></a><a href="#lab">进入实验室 <span>↗</span></a></div></div></div></section>
   </main>
 
   <footer class="footer section-wrap"><div class="footer-top"><span>MAO / STUDIO</span><span>AN OPEN-ENDED SPACE</span><a href="#home">返回顶部 ↑</a></div><div class="footer-word">STILL <span>MAKING</span><span class="footer-star">✳</span></div><div class="footer-bottom"><span>© 2026 MAO — CONCEPT PREVIEW</span><span>DESIGNED TO BE UNFINISHED.</span></div></footer>

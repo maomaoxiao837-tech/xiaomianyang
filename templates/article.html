@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1eee6">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{TITLE}} — MAO / STUDIO">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <link rel="icon" href="data:,">
+  <title>{{TITLE}} — 文字档案 / MAO</title>
+  <link rel="stylesheet" href="../../writings.css">
+  <script src="../../writings.js" defer></script>
+</head>
+<body class="manuscript">
+  <a class="skip-link" href="#article-body">跳到正文</a>
+  <header class="reader-toolbar"><a href="../index.html">← 返回文字档案</a><a class="reader-brand" href="../../index.html">MAO / STUDIO</a><span class="reader-position" aria-hidden="true">READING <span id="readPercent">0%</span></span></header>
+  <div class="reader-progress" aria-hidden="true"><span id="articleProgress"></span></div>
+  <main class="manuscript-layout" id="top">
+    <article class="manuscript-article" aria-labelledby="article-title">
+      <header class="manuscript-heading">
+        <div class="manuscript-register"><span>文字档案 / {{ID}}</span><span>MAO · WRITINGS</span></div>
+        <div class="manuscript-meta">{{DATE}}<span>{{CATEGORIES}}</span></div>
+        <h1 id="article-title">{{TITLE}}</h1>
+        {{SUBTITLE}}
+      </header>
+      {{COVER}}
+      <div class="prose" id="article-body">{{BODY}}</div>
+      <footer class="manuscript-end"><span>— 文 / MAO —</span><div><a href="../index.html">← 返回文字档案</a><a href="#top">回到篇首 ↑</a></div></footer>
+    </article>
+    <aside class="manuscript-margin" aria-label="阅读辅助">{{TOC}}<a class="source-link" href="../../{{SOURCE}}" download>下载原文 .md ↓</a></aside>
+  </main>
+  <footer class="reader-footer"><span>未完成的世界</span><span>THE UNFINISHED WORLD / MAO</span></footer>
+</body>
+</html>

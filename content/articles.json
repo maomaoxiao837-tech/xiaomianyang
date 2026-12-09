@@ -1,0 +1,28 @@
+[
+  {
+    "id": "001",
+    "slug": "who-decides-what-i-want",
+    "title": "谁在决定我想要什么？",
+    "subtitle": "框架效应、偏好建构与 AI 对自主决策的影响",
+    "date": null,
+    "categories": ["认知科学", "人机关系", "自主性"],
+    "excerpt": "比起获得一个正确的答案，我更希望保留重新定义问题的能力。",
+    "featured": true,
+    "cover": null,
+    "coverAlt": "",
+    "source": "content/who-decides-what-i-want.md"
+  },
+  {
+    "id": "002",
+    "slug": "doubao-did-not-say",
+    "title": "豆包没有讲",
+    "subtitle": "",
+    "date": "2026-11-28",
+    "categories": ["教育", "AI", "社会观察"],
+    "excerpt": "他们赞美机器的思考能力，却很少检查自己的思考能力。",
+    "featured": false,
+    "cover": "assets/writings/doubao-original.png",
+    "coverAlt": "《豆包没有讲》原始封面：辩论赛、校园与人工智能教育的拼贴画。",
+    "source": "content/doubao-did-not-say.md"
+  }
+]

@@ -36,7 +36,7 @@
     progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
     const middle = window.scrollY + innerHeight * .35;
     let active = '';
-    for (const id of ['works', 'lab', 'about']) {
+    for (const id of ['works', 'lab', 'writings', 'about']) {
       const el = $('#' + id);
       if (el.offsetTop <= middle && el.offsetTop + el.offsetHeight > middle) active = id;
     }
