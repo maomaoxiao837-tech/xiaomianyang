@@ -6,7 +6,7 @@
 
 文章列表：https://maomaoxiao837-tech.github.io/xiaomianyang/writings/index.html
 
-新增首页文字档案预览、独立文章列表、两篇完整的静态阅读页。没有引入前端框架、数据库或后台服务。访问者不需要安装任何东西。
+当前包含约 4.9 秒四幕入口开场、三个展区入口、首页与独立页面的横向文章展廊、临界阻尼弹簧和卡片跟随高光，以及两篇完整的静态阅读页。没有引入前端框架、数据库或后台服务。访问者不需要安装任何东西。
 
 ## 先看本地预览
 
@@ -20,11 +20,11 @@ npm.cmd run preview
 
 首次下载仓库后先运行 `npm.cmd ci` 安装生成依赖；以后修改文章，通常只需要重新 `npm.cmd run build`，然后刷新浏览器。依赖只用于本地生成，线上网页无需 Node.js。
 
-- 首页：http://127.0.0.1:8773/xiaomianyang/
-- 首页文字区：http://127.0.0.1:8773/xiaomianyang/#writings
-- 全部文章：http://127.0.0.1:8773/xiaomianyang/writings/index.html
-- 精选文章：http://127.0.0.1:8773/xiaomianyang/writings/who-decides-what-i-want/index.html
-- 第二篇：http://127.0.0.1:8773/xiaomianyang/writings/doubao-did-not-say/index.html
+- 首页：http://127.0.0.1:8775/xiaomianyang/
+- 首页文字区：http://127.0.0.1:8775/xiaomianyang/#writings
+- 全部文章：http://127.0.0.1:8775/xiaomianyang/writings/index.html
+- 精选文章：http://127.0.0.1:8775/xiaomianyang/writings/who-decides-what-i-want/index.html
+- 第二篇：http://127.0.0.1:8775/xiaomianyang/writings/doubao-did-not-say/index.html
 
 预览服务故意带 `/xiaomianyang/`，模拟 GitHub Pages 项目路径。它也支持根路径预览。服务只监听本机，手机端检查使用浏览器设备模拟；手机不能直接打开电脑的 `127.0.0.1` 地址。按 Ctrl+C 关闭服务。
 
@@ -97,7 +97,7 @@ index.html + writings/index.html + writings/<slug>/index.html
 ```
 
 3. 有封面时，将图片放入 `assets/writings/`，把 `cover` 改成 `assets/writings/文件名.png`，并填写 `coverAlt`。没有封面时使用 `null`，不需要制作占位图片。文件路径错误时生成器会提示“封面待补充”，页面退回文字排版。
-4. 执行 `npm.cmd run build`，刷新预览。首页显示最多前三篇，精选优先；独立列表显示全部真实文章。
+4. 执行 `npm.cmd run build`，刷新预览。首页和独立展廊均显示真实文章，精选优先。
 
 字段规则：`id` 是唯一档案编号；`slug` 是唯一英文小写 URL 标识，可以带短横线，发布后尽量保持稳定；`date` 使用真实的 `YYYY-MM-DD`，未知用 `null`；`featured` 为 `true` 时使用大排版。新增文章不需要编辑 HTML/CSS。
 
@@ -143,7 +143,7 @@ npm.cmd run package
 npm.cmd run build
 git status --short
 git diff --stat
-git add content assets/writings writings templates scripts index.html app.js writings.css writings.js package.json package-lock.json README.md .gitignore .nojekyll
+git add content assets/writings writings templates scripts index.html app.js sketch.js writings.css writings.js entrance.css entrance.js spotlight.css spotlight.js gallery.css gallery.js gallery-spring.js transition.js package.json package-lock.json README.md .gitignore .nojekyll
 git diff --cached --stat
 git commit -m "Update writings archive"
 git push origin main
@@ -156,3 +156,14 @@ git push origin main
 部署前已检查原文/封面哈希、正文显示逐字比对、直接访问/刷新/返回、目录/进度、无封面、桌面/手机/平板/横屏、原滚动叙事/详情/筛选/粒子实验/动效开关以及 JS/HTTP 错误。手机模拟覆盖 320、390 像素宽度，另检查 768 像素平板和 844×390 横屏。使用本机 Edge 的无界面浏览器模拟；未在真实 iPhone 或 Safari 中实测。检查记录和截图只保存在开发电脑的 `qa/`，不上传到仓库。
 
 修改正文后运行 `npm.cmd run build`；模板和资料表才是可维护源文件，不直接手改生成 HTML。
+
+## 开场与展廊维护
+
+- entrance.js / entrance.css：四幕开场、入口的临界阻尼错峰、重播/跳过、再次访问和减少动效。
+- gallery-spring.js：展廊物理参数集中在开头；质量 1、刚度 105、阻尼比 1，阻尼系数自动计算约 20.4939，边界恢复系数 0.45，最大越界为卡片间距的 26%。
+- gallery.js / gallery.css：横向展品与阅读页顶部导航，记录来源和浏览位置；首页进入则返回首页文字区，独立展廊进入则返回独立展廊。
+- transition.js：绘制前配置共享元素转场，兼容浏览器的转场取消。
+- spotlight.js / spotlight.css：鼠标跟随高光、局部边框和触摸反馈，不拦截拖动和点击。
+- hands.png 保留原始图片，通过首页 SVG 蒙版引用原图分层运动。
+
+本地旧版本分别保留在原目录。维护当前版本请使用最新目录或重新下载 GitHub 仓库，不要拿旧展示包覆盖。预览文档及 qa 检查材料留在开发电脑，不包含在发布包内。

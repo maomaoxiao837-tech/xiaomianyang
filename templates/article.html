@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><script src="../../transition.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f1eee6">
   <meta name="description" content="{{DESCRIPTION}}">
@@ -11,12 +11,12 @@
   <link rel="icon" href="data:,">
   <title>{{TITLE}} — 文字档案 / MAO</title>
   <link rel="stylesheet" href="../../writings.css">
-  <script src="../../writings.js" defer></script>
+  <script src="../../writings.js" defer></script><link rel="stylesheet" href="../../gallery.css"><script src="../../gallery.js" defer></script>
 </head>
 <body class="manuscript">
   <a class="skip-link" href="#article-body">跳到正文</a>
   <header class="reader-toolbar"><a href="../index.html">← 返回文字档案</a><a class="reader-brand" href="../../index.html">MAO / STUDIO</a><span class="reader-position" aria-hidden="true">READING <span id="readPercent">0%</span></span></header>
-  <div class="reader-progress" aria-hidden="true"><span id="articleProgress"></span></div>
+  <nav class="article-shelf" aria-label="切换文章">{{SHELF}}</nav><div class="reader-progress" aria-hidden="true"><span id="articleProgress"></span></div>
   <main class="manuscript-layout" id="top">
     <article class="manuscript-article" aria-labelledby="article-title">
       <header class="manuscript-heading">

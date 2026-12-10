@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><script src="../transition.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101113">
   <meta name="description" content="MAO / STUDIO 文字档案。关于认知、人机关系与社会的创作手稿。">
@@ -10,8 +10,8 @@
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../sketch.css">
   <link rel="stylesheet" href="../writings.css">
-  <script src="../writings.js" defer></script>
-</head>
+  <script src="../writings.js" defer></script><link rel="stylesheet" href="../gallery.css"><script src="../gallery-spring.js" defer></script><script src="../gallery.js" defer></script>
+<link rel="stylesheet" href="../spotlight.css"><script src="../spotlight.js" defer></script></head>
 <body class="writings-index">
   <a class="skip-link" href="#archive-main">跳到文字档案</a>
   <header class="site-header">
@@ -28,7 +28,7 @@
     <div class="archive-masthead"><p class="writing-label">03 / WRITINGS</p><span class="writing-label">MAO / TEXT ARCHIVE</span></div>
     <div class="archive-heading"><h1>文字档案<span>WRITINGS</span></h1><p>未完成的世界，<br>也以文字的形式存在。</p></div>
     <div class="archive-rule"><span>思考 / 手稿 / 观察</span><span>{{COUNT}} 篇存档</span></div>
-    {{ARTICLES}}
+    <div class="exhibit-track" id="exhibitTrack" tabindex="0" aria-label="文章横向展廊，使用左右方向键或拖动浏览">{{EXHIBITS}}</div><div class="gallery-controls"><span>拖动浏览 / 点击阅读</span><div><button id="galleryPrev" aria-label="向左浏览">←</button><span id="galleryPosition" aria-live="polite">01 / {{COUNT}}</span><button id="galleryNext" aria-label="向右浏览">→</button></div></div>
     <div class="archive-end"><span>END OF ARCHIVE / 持续记录中</span><a href="../index.html#writings">返回展馆 ↗</a></div>
   </main>
   <footer class="writing-footer section-wrap"><a href="../index.html">MAO / STUDIO</a><span>THE UNFINISHED WORLD</span></footer>

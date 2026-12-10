@@ -1,0 +1,7 @@
+.spotlight{position:relative;isolation:isolate;--spot-x:50%;--spot-y:50%;--spot-on:0}
+.spotlight:before,.spotlight:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:4;opacity:var(--spot-on);transition:opacity .35s ease}
+.spotlight:before{padding:1px;background:radial-gradient(240px circle at var(--spot-x) var(--spot-y),rgba(203,224,166,.7),transparent 75%);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask-composite:exclude;-webkit-mask-composite:xor}
+.spotlight:after{background:radial-gradient(350px circle at var(--spot-x) var(--spot-y),rgba(207,225,174,.065),transparent 72%)}
+.spotlight:focus-visible{--spot-on:.8}.spotlight .entry-arrow,.spotlight .exhibit-caption h2 b{transition:transform .28s ease,color .28s ease}.spotlight.spot-hover .entry-arrow,.spotlight.spot-hover .exhibit-caption h2 b{transform:translate(3px,-3px);color:#d7f98a}.spotlight.spot-hover .entry-copy strong,.spotlight.spot-hover .exhibit-caption h2{color:#f7faee}
+.spotlight.spot-touch{--spot-on:.65}.spotlight.spot-touch .entry-arrow{transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){.spotlight:before,.spotlight:after,.spotlight .entry-arrow,.spotlight .exhibit-caption h2 b{transition:none!important}.spotlight.spot-hover .entry-arrow,.spotlight.spot-hover .exhibit-caption h2 b{transform:none}}

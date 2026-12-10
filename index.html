@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8" /><script src="transition.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0b0c0e" />
   <link rel="icon" href="data:," />
   <meta name="description" content="MAO / 未完成的世界。一座关于影像、交互与视觉实验的个人数字展馆概念预览。" />
   <title>MAO — 未完成的世界 / Experimental Gallery</title>
   <link rel="stylesheet" href="./styles.css" /><link rel="stylesheet" href="./sketch.css" />
-<link rel="stylesheet" href="integration.css" /><link rel="stylesheet" href="writings.css" /></head>
+<link rel="stylesheet" href="integration.css" /><link rel="stylesheet" href="writings.css" /><link rel="stylesheet" href="gallery.css"><script src="gallery-spring.js" defer></script><script src="gallery.js" defer></script><link rel="stylesheet" href="entrance.css"><link rel="stylesheet" href="spotlight.css"><script src="entrance.js" defer></script><script src="spotlight.js" defer></script></head>
 <body><a class="skip-link" href="#works">跳到作品</a>
   <div class="grain" aria-hidden="true"></div>
   <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
@@ -28,10 +28,19 @@
 
   <main id="mainContent">
     <section class="sketch-hero" id="home">
-      <div class="sketch-guides" aria-hidden="true"><i></i><b></b><span>+</span></div>
-      <div class="sketch-art" aria-hidden="true"></div>
+      
+      <div class="entrance-art" aria-hidden="true"><svg viewBox="0 0 1536 1024" preserveAspectRatio="xMidYMid meet">
+<defs><linearGradient id="upperFade" x2="0" y2="1"><stop offset="0" stop-color="white"/><stop offset=".48" stop-color="white"/><stop offset=".56" stop-color="black"/></linearGradient><linearGradient id="lowerFade" x2="0" y2="1"><stop offset=".48" stop-color="black"/><stop offset=".57" stop-color="white"/><stop offset="1" stop-color="white"/></linearGradient><mask id="upperHand"><rect width="1536" height="1024" fill="url(#upperFade)"/></mask><mask id="lowerHand"><rect width="1536" height="1024" fill="url(#lowerFade)"/></mask><radialGradient id="creationGlow"><stop stop-color="#d7f98a" stop-opacity=".7"/><stop offset="1" stop-color="#d7f98a" stop-opacity="0"/></radialGradient></defs>
+<g class="hand hand-upper"><image href="hands.png" width="1536" height="1024" mask="url(#upperHand)"/></g><g class="hand hand-lower"><image href="hands.png" width="1536" height="1024" mask="url(#lowerHand)"/></g>
+<g class="construction-lines" fill="none" stroke="#bac3aa" stroke-width="1"><path pathLength="1" d="M100 120 H1400 V910 H100 Z"/><path pathLength="1" d="M300 190 V900 M100 530 H1420 M1100 170 V900"/><path pathLength="1" d="M1075 535 C850 200 220 190 300 520 S1280 890 1270 620"/></g>
+<g class="creation-lines" fill="none" stroke="#d7f98a" stroke-width="1"><path pathLength="1" d="M1075 535 C950 430 740 430 410 520"/><path pathLength="1" d="M1075 535 C1160 600 1130 770 770 775"/></g><g class="creation-light"><circle cx="1075" cy="535" r="32" fill="url(#creationGlow)"/><circle cx="1075" cy="535" r="2.5" fill="#d7f98a"/></g></svg></div>
       <div class="sketch-top"><span>MAO / EXPERIMENTAL GALLERY</span><span>一座持续生长的数字展馆</span></div>
-      <div class="sketch-title"><p class="sketch-eyebrow">在想象与现实之间</p><h1>未完成<span>的世界</span><em>＊</em></h1><p class="sketch-english">THE UNFINISHED WORLD</p></div>
+      <div class="sketch-title"><p class="sketch-eyebrow">在想象与现实之间</p><h1><span class="title-line">未完成</span><span class="title-line">的世界</span><em>＊</em></h1><p class="sketch-english">THE UNFINISHED WORLD</p></div>
+      <nav class="entrance-links" aria-label="探索展区">
+<a class="entrance-link" href="#works"><span class="entry-number">01</span><span class="entry-copy"><strong>实验效果展示</strong><small>SELECTED EXPERIMENTS</small></span><b class="entry-arrow" aria-hidden="true">↗</b></a>
+<a class="entrance-link" href="#writings"><span class="entry-number">02</span><span class="entry-copy"><strong>精选文章展示</strong><small>SELECTED WRITINGS</small></span><b class="entry-arrow" aria-hidden="true">↗</b></a>
+<a class="entrance-link" href="#lab"><span class="entry-number">03</span><span class="entry-copy"><strong>实验室</strong><small>THE LABORATORY</small></span><b class="entry-arrow" aria-hidden="true">↗</b></a>
+</nav><button class="skip-intro" id="skipIntro" type="button" hidden>跳过开场 ↗</button>
       <div class="sketch-note"><span class="note-line"></span><p>一只手构想，另一只手回应。<br>让尚未成形的想法，有迹可循。</p></div>
       <div class="sketch-bottom"><a href="#works">向下浏览作品 <span class="scroll-stroke" aria-hidden="true"></span></a><span>保持好奇。保持未完成。</span><button id="replayIntro" type="button">重看开场</button></div>
     </section>
@@ -63,18 +72,7 @@
 
     <section class="writings-preview section-wrap" id="writings" aria-labelledby="writings-title">
       <div class="writing-section-top"><div><p class="section-kicker"><span class="section-no">03 /</span> WRITINGS</p><h2 id="writings-title">文字档案</h2></div><a class="writing-all" href="./writings/index.html">查看全部文章 <span>02 ↗</span></a></div>
-      <article class="writing-feature">
-    <div class="feature-main"><p class="writing-label">精选文章 / 001</p>
-    <h3><a href="./writings/who-decides-what-i-want/index.html">谁在决定我想要什么？</a></h3>
-    <p class="feature-subtitle">框架效应、偏好建构与 AI 对自主决策的影响</p>
-    <div class="writing-meta"><span class="date-pending">日期待补充</span><span>认知科学 / 人机关系 / 自主性</span></div></div>
-    <div class="feature-side"><div class="excerpt"><span class="writing-label">原文摘录</span><p>比起获得一个正确的答案，我更希望保留重新定义问题的能力。</p></div>
-    <a class="writing-read" href="./writings/who-decides-what-i-want/index.html">阅读手稿 <span aria-hidden="true">↗</span></a></div>
-  </article>
-<article class="writing-row has-cover"><span class="writing-label row-number">002</span>
-  <div class="row-copy"><h3><a href="./writings/doubao-did-not-say/index.html">豆包没有讲</a></h3><div class="writing-meta"><time datetime="2026-11-28">2026.11.28</time><span>教育 / AI / 社会观察</span></div><p class="row-excerpt">他们赞美机器的思考能力，却很少检查自己的思考能力。</p></div>
-  <a class="row-cover" href="./writings/doubao-did-not-say/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/writings/doubao-original.png" alt="" loading="lazy" width="768" height="1024"></a>
-  <a class="row-arrow" href="./writings/doubao-did-not-say/index.html" aria-label="阅读：豆包没有讲">↗</a></article>
+      <div class="exhibit-track" id="exhibitTrack" data-gallery-return="./index.html#writings" tabindex="0" aria-label="文章横向展廊，使用左右方向键或拖动浏览"><a class="exhibit" href="./writings/who-decides-what-i-want/index.html" data-exhibit="who-decides-what-i-want"><div class="exhibit-surface" data-surface="who-decides-what-i-want"><div class="exhibit-type"><span>MAO / WRITINGS</span><strong>谁在决定我想要什么？</strong><small>框架效应、偏好建构与 AI 对自主决策的影响</small><i>001 / 手稿</i></div></div><div class="exhibit-caption"><span>001 / 精选手稿</span><h2>谁在决定我想要什么？ <b>↗</b></h2><div class="writing-meta"><span class="date-pending">日期待补充</span><span>认知科学 / 人机关系 / 自主性</span></div></div></a><a class="exhibit" href="./writings/doubao-did-not-say/index.html" data-exhibit="doubao-did-not-say"><div class="exhibit-surface" data-surface="doubao-did-not-say"><img src="./assets/writings/doubao-original.png" alt="" draggable="false" width="768" height="1024"></div><div class="exhibit-caption"><span>002 / 文字档案</span><h2>豆包没有讲 <b>↗</b></h2><div class="writing-meta"><time datetime="2026-11-28">2026.11.28</time><span>教育 / AI / 社会观察</span></div></div></a></div><div class="gallery-controls"><span>拖动浏览 / 点击阅读</span><div><button id="galleryPrev" aria-label="向左浏览">←</button><span id="galleryPosition" aria-live="polite">01 / 02</span><button id="galleryNext" aria-label="向右浏览">→</button></div></div>
     </section>
     <section class="manifesto section-wrap" id="about"><div class="section-kicker"><span class="section-no">04 /</span> ABOUT THE CREATOR</div><div class="manifesto-grid"><div class="manifesto-symbol" aria-hidden="true">✳<span>MAO / STUDIO</span></div><div class="manifesto-content"><h2>创作不一定<br/>需要<span class="serif-em">答案。</span></h2><p>MAO / STUDIO 是一个正在形成中的个人数字展馆。它关心影像如何传递情绪、交互如何改变观看，以及一个尚未完成的想法如何逐渐有了形状。</p><p>这里保留概念草稿、探索过程与新的尝试。作品与个人故事，会慢慢填满这个世界。</p><div class="manifesto-actions"><a href="#works">浏览作品 <span>↗</span></a><a href="#lab">进入实验室 <span>↗</span></a></div></div></div></section>
   </main>

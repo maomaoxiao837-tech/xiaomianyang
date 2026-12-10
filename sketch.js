@@ -1,9 +1,6 @@
 (() => {
 const hero=document.querySelector('.sketch-hero');
-document.querySelector('#replayIntro').addEventListener('click',()=>{
- if(document.body.classList.contains('motion-off')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- hero.classList.add('intro-static');void hero.offsetWidth;hero.classList.remove('intro-static');
-});
+
 const view=document.querySelector('#detailView');
 view.setAttribute('role','dialog');view.setAttribute('aria-modal','true');
 document.addEventListener('keydown',e=>{if(e.key!=='Tab'||!view.classList.contains('open'))return;
