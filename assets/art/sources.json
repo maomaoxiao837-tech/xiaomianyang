@@ -1,0 +1,67 @@
+{
+  "stage": "2 / static review — not published",
+  "checkedOn": "2026-12-11",
+  "implementation": "Local unmodified JPEGs; grayscale, inversion, cropping and edge fading are applied in art-direction.css. No remote artwork requests at runtime.",
+  "assets": [
+    {
+      "file": "piranesi-drawbridge.jpg",
+      "artist": "Giovanni Battista Piranesi",
+      "title": "The Drawbridge, from Carceri d'invenzione (Imaginary Prisons)",
+      "date": "ca. 1749–50",
+      "collection": "The Metropolitan Museum of Art, 37.45.3(23)",
+      "source": "https://www.metmuseum.org/art/collection/search/337060",
+      "download": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/337060/779138/main-image",
+      "rights": "Public Domain; The Met Open Access / CC0",
+      "rightsSource": "https://www.metmuseum.org/hubs/open-access",
+      "usage": "Works introduction: localized architectural fragment; scroll-story margins: lower-opacity echo. This first-state print differs from the darker print in the supplied reference.",
+      "bytes": 491015,
+      "sha256": "fcc4f3396af864a2e6d68f8f346c2f7749c271814f3fccf677e32a0a67c45fa1"
+    },
+    {
+      "file": "goya-reason.jpg",
+      "artist": "Francisco Goya",
+      "title": "El sueño de la razon produce monstruos (The Sleep of Reason Produces Monsters)",
+      "date": "published 1799",
+      "collection": "National Gallery of Art, Rosenwald Collection, 1943.3.4711.qq",
+      "source": "https://www.nga.gov/artworks/7502-el-sueno-de-la-razon-produce-monstruos-sleep-reason-produces-monsters",
+      "download": "https://api.nga.gov/iiif/f44b3d3d-d3a5-4cd2-b7f2-30b4479c6741/full/!800,800/0/default.jpg",
+      "rights": "Public Domain / NGA Open Access, as marked on the object page",
+      "usage": "Upper etching fragment in homepage writings and independent archive headers; lower animal vignette excluded from visible crop. Not loaded by article reading pages.",
+      "bytes": 163125,
+      "sha256": "87e2ca45de4d06e64a222386dca2a6e758c2db074d52a79d3c0d27ccca86ded8"
+    },
+    {
+      "file": "wright-air-pump.jpg",
+      "artist": "Joseph Wright of Derby",
+      "title": "An Experiment on a Bird in the Air Pump",
+      "date": "1768",
+      "collection": "National Gallery, London; reproduction via Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby,_1768.jpg",
+      "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg/1280px-An_Experiment_on_a_Bird_in_an_Air_Pump_by_Joseph_Wright_of_Derby%2C_1768.jpg",
+      "rights": "Public Domain Mark 1.0 / PD-Art as recorded on Commons",
+      "rightsSource": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "usage": "Desaturated local lighting fragment behind laboratory text; original interactive particle canvas remains the foreground.",
+      "bytes": 210971,
+      "sha256": "3b4336d69ab6d03c4dc85bd427f46a24c3cf16d49f3addc0a7d6c95df50a0c9e"
+    }
+  ],
+  "referencesOnly": [
+    {
+      "artist": "Leonardo da Vinci",
+      "title": "Adoration of the Magi",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_Adoration_of_the_Magi.jpg",
+      "rights": "Reference reproduction marked Public Domain / PD-Art on Commons",
+      "usage": "Compositional reference only: new SVG perspective studies, broken arch contours and incomplete triangular grouping around the existing pencil hand. No reproduction of the full painting is shipped."
+    },
+    {
+      "artist": "Michelangelo",
+      "title": "The Creation of Adam (hand detail)",
+      "source": "User supplied reference image in this conversation",
+      "usage": "Reference only, not shipped. Existing original hands.png and opening animation are preserved."
+    }
+  ],
+  "originalArtwork": {
+    "file": "../../hands.png",
+    "usage": "Existing project asset, unchanged; original project rights retained, not relicensed as public domain."
+  }
+}
